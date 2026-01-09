@@ -1,0 +1,9 @@
+{
+  "name": "Gemini Multimodal Suite",
+  "description": "A comprehensive showcase of the latest Gemini 2.5 and 3 series models, featuring Live Voice, Veo Video Generation, Pro Image Studio, Search/Maps Grounding, and Advanced Reasoning.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
